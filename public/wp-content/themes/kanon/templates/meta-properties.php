@@ -16,9 +16,9 @@ $tpl_dir = get_bloginfo( 'template_url' );
 <meta name="apple-mobile-web-app-title" content="<?= bloginfo('name') ?>">
 <meta name="mobile-web-app-capable" content="yes">
 
-<meta name="theme-color" content="#2a2033">
-<meta name="msapplication-navbutton-color" content="#2a2033">
-<meta name="apple-mobile-web-app-status-bar-style" content="#2a2033">
+<meta name="theme-color" content="#12263A">
+<meta name="msapplication-navbutton-color" content="#12263A">
+<meta name="apple-mobile-web-app-status-bar-style" content="#12263A">
 
 <meta property="og:site_name" content="<?= $_SERVER['HTTP_HOST']?>">
 <meta property="og:title" content="<?= get_title_meta_tag() ?>">
@@ -36,4 +36,5 @@ $tpl_dir = get_bloginfo( 'template_url' );
 <meta property="vk:image" content="/img/snippets/vk.jpg" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<!--Вставить ссылку на Google Fonts-->
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">

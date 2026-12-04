@@ -13,10 +13,11 @@
     style: normal
     weight: $medium-weight
 
-$light-weight: 200
+// PT Serif существует только в начертаниях 400 и 700
+$light-weight: 400
 $normal-weight: 400
-$medium-weight: 500
-$bold-weight: 600
+$medium-weight: 400
+$bold-weight: 700
 
 // РАЗМЕРЫ ТЕКСТА
 // XS - EXTRA SMALL
@@ -223,10 +224,18 @@ $bold-weight: 600
 .lg-text-uppercase
   +lg-text-uppercase
 
-// РАЗМЕРЫ ЗАГОЛОВКОВ
+// РАЗМЕРЫ ЗАГОЛОВКОВ (PT Serif, десктоп: H1 44–52, H2 32–36, H3 24–28)
+// Letter-spacing заголовков: от -0.01em до -0.02em
+=ff-headings-bold
+  font:
+    family: $heading-font
+    style: normal
+    weight: $bold-weight
+  color: $navy
+
 h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6
-  +ff-headings
-  letter-spacing: -.02em
+  +ff-headings-bold
+  letter-spacing: -.015em
   line-height: 1.2
   a
     color: $accent
@@ -235,70 +244,87 @@ h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6
 
 h2, h3, h4, h5, h6, .h2, .h3, .h4, .h5, .h6
   margin-top: 0
-  margin-bottom: .5em
+  margin-bottom: .6em
 
 =h1
-  +ff-headings
-  font-size: calc(1.375rem + 1.5vw)
-  letter-spacing: -0.03em
-  margin-top: .5rem
-  margin-bottom: .75em
+  +ff-headings-bold
+  font-size: 34px
+  letter-spacing: -.02em
+  line-height: 1.15
+  margin-top: 0
+  margin-bottom: .6em
+  @media (min-width: $md)
+    font-size: 44px
+  @media (min-width: $lg)
+    font-size: 48px
   @media (min-width: $xl)
-    font-size: 4.5rem
+    font-size: 52px
 h1, .h1
   +h1
 
 =h2
-  +ff-headings
-  font-size: calc(1.325rem + .9vw)
-  letter-spacing: 0.015em
+  +ff-headings-bold
+  font-size: 26px
+  letter-spacing: -.015em
+  @media (min-width: $md)
+    font-size: 32px
   @media (min-width: $xl)
-    font-size: 3.5rem
-    letter-spacing: -0.01em
-
+    font-size: 36px
 h2, .h2
   +h2
 
 =h3
-  +ff-headings
-  font-size: calc(1.3rem + .6vw)
-  letter-spacing: 0.01em
+  +ff-headings-bold
+  font-size: 21px
+  letter-spacing: -.01em
+  @media (min-width: $md)
+    font-size: 24px
   @media (min-width: $xl)
-    font-size: 2.75rem
-    letter-spacing: -0.02em
+    font-size: 28px
 h3, .h3
   +h3
 
 =h4
-  +ff-headings
-  font-size: calc(1.275rem + .3vw)
-  letter-spacing: 0.015em
+  +ff-headings-bold
+  font-size: 20px
+  letter-spacing: -.01em
   @media (min-width: $xl)
-    font-size: 2.25rem
-    letter-spacing: -0.01em
+    font-size: 22px
 h4, .h4
   +h4
 
 =h5
-  +ff-headings
-  font-size: 2rem
-  letter-spacing: 0.015em
+  +ff-headings-bold
+  font-size: 18px
 h5, .h5
   +h5
 
 =h6
-  +ff-headings
-  font-size: 1.75rem
-  letter-spacing: 0.015em
+  +ff-headings-bold
+  font-size: 16px
 
 h6, .h6
   +h6
 
+// Основной текст: Regular 17–18px, letter-spacing 0
+body
+  font-family: $text-font
+  font-weight: $normal-weight
+  font-size: 17px
+  line-height: 1.65
+  letter-spacing: 0
+  color: $black
+  background-color: $bg
+  -webkit-font-smoothing: antialiased
+  @media (min-width: $xl)
+    font-size: 18px
+
 p
-  margin-bottom: 1.4em
+  margin-bottom: 1.2em
 
 p, div
-  +md-text-normal
+  font-size: inherit
+  line-height: inherit
 
 // СПИСКИ
 ul, ol
@@ -317,9 +343,9 @@ ul:not([class])
   position: relative
 
   & > li
-    +md-text-normal
     margin-bottom: .5rem
-
+    font-size: inherit
+    line-height: inherit
     &:before
       content: ''
       position: absolute
@@ -327,10 +353,9 @@ ul:not([class])
       height: 6px
       display: inline-block
       left: 0
-      background: url("img/icons/dots.svg") no-repeat
-      margin-top: .6rem
-      @media(min-width: $sm)
-        margin-top: 1rem
+      background: $accent
+      transform: rotate(45deg)
+      margin-top: .7em
 
 li > ol,
 li > ul

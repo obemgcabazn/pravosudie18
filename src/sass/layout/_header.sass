@@ -1,0 +1,143 @@
+// ШАПКА: фон #12263A, цвет логотипа
+.site-header
+  background: $navy
+  color: $light-text
+  position: relative
+  z-index: 20
+  a
+    color: $light-text
+    &:hover
+      color: $gold
+      text-decoration: none
+
+.site-header__top
+  display: flex
+  align-items: center
+  justify-content: space-between
+  gap: 16px
+  padding: 14px 0
+
+.site-brand
+  display: inline-flex
+  align-items: center
+  gap: 12px
+  color: $gold !important
+  &:hover
+    color: lighten($gold, 8%) !important
+  &__mark
+    width: 52px
+    height: 52px
+    border-radius: 50%
+    overflow: hidden
+    flex: none
+    img
+      display: block
+      width: 300%
+      max-width: none
+      margin: -70% 0 0 -100%
+  &__text
+    display: flex
+    flex-direction: column
+    line-height: 1
+  &__name
+    font-family: $heading-font
+    font-weight: $bold-weight
+    font-size: 26px
+    letter-spacing: .18em
+  &__sub
+    font-size: 11px
+    letter-spacing: .14em
+    text-transform: uppercase
+    color: $light-text
+    margin-top: 5px
+
+.site-contacts
+  display: none
+  align-items: center
+  gap: 28px
+  font-size: 16px
+  @media (min-width: $lg)
+    display: flex
+  a
+    display: inline-flex
+    align-items: center
+    gap: 8px
+  svg
+    width: 16px
+    height: 16px
+    fill: $gold
+    flex: none
+
+.site-contacts__phone
+  font-weight: $bold-weight
+
+// Бургер
+.nav-toggle
+  display: inline-flex
+  flex-direction: column
+  justify-content: center
+  gap: 5px
+  width: 44px
+  height: 44px
+  padding: 10px
+  @media (min-width: $md)
+    display: none
+  span
+    display: block
+    height: 2px
+    background: $gold
+    +transition(transform .2s, opacity .2s)
+  &[aria-expanded="true"]
+    span:nth-child(1)
+      transform: translateY(7px) rotate(45deg)
+    span:nth-child(2)
+      opacity: 0
+    span:nth-child(3)
+      transform: translateY(-7px) rotate(-45deg)
+
+// Меню: Medium 15–16px
+.site-nav
+  border-top: 1px solid rgba($gold, .25)
+  display: none
+  &.is-open
+    display: block
+  @media (min-width: $md)
+    display: block
+  ul
+    list-style: none
+    margin: 0
+    padding: 0
+    display: flex
+    flex-direction: column
+    @media (min-width: $md)
+      flex-direction: row
+      gap: 8px
+  li
+    position: relative
+    margin: 0
+    &::before
+      display: none
+  a
+    display: block
+    padding: 12px 0
+    font-size: 15px
+    font-weight: $medium-weight
+    letter-spacing: .06em
+    text-transform: uppercase
+    @media (min-width: $md)
+      padding: 14px 18px
+    @media (min-width: $xl)
+      font-size: 16px
+  .current-menu-item > a,
+  a[aria-current="page"]
+    color: $gold
+
+// Контакты в мобильном меню
+.site-nav__contacts
+  padding: 8px 0 16px
+  display: flex
+  flex-direction: column
+  gap: 6px
+  font-size: 16px
+  @media (min-width: $lg)
+    display: none

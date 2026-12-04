@@ -1,0 +1,119 @@
+// ЦВЕТОВАЯ СХЕМА (docs/Readme.md)
+// Подключается после colors-*, переопределяет --black / --white и добавляет цвета темы
+\:root
+  --black: #{$black}
+  --white: #{$white}
+  --bg: #{$bg}
+  --navy: #{$navy}
+  --muted: #{$muted}
+  --light-text: #{$light-text}
+  --gold: #{$gold}
+  --accent: #{$accent}
+
+body
+  margin: 0
+
+a
+  color: $accent
+  text-decoration: none
+  +transition(color .2s)
+  &:hover
+    color: darken($accent, 8%)
+    text-decoration: underline
+
+// Ссылки на тёмном фоне
+.on-dark
+  color: $light-text
+  a
+    color: $gold
+    &:hover
+      color: lighten($gold, 8%)
+
+p, span
+  color: inherit
+
+.container
+  position: relative
+
+// Секции
+.section
+  padding: 48px 0
+  @media (min-width: $md)
+    padding: 72px 0
+
+.section--dark
+  background: $navy
+  color: $light-text
+  h1, h2, h3, h4
+    color: $white
+  a
+    color: $gold
+    &:hover
+      color: lighten($gold, 8%)
+
+// Список с маркерами-ромбами (для ul с классом)
+ul.list-diamond
+  list-style: none
+  padding-left: 22px
+  li
+    position: relative
+    margin-bottom: .45em
+    &::before
+      content: ''
+      position: absolute
+      left: -22px
+      top: .7em
+      width: 6px
+      height: 6px
+      background: $accent
+      transform: rotate(45deg)
+
+// Ширина текстового блока 620–680px
+.text-measure
+  max-width: 660px
+
+.section-title
+  margin-bottom: 1.2em
+  &::after
+    content: ''
+    display: block
+    width: 56px
+    height: 3px
+    background: $gold
+    margin-top: .5em
+
+// Кнопки темы
+.button
+  display: inline-block
+  padding: .75em 1.6em
+  font-size: 16px
+  font-weight: $bold-weight
+  line-height: 1.2
+  border: 2px solid $accent
+  border-radius: 2px
+  background: $accent
+  color: $white
+  text-decoration: none
+  +transition(background-color .2s, color .2s, border-color .2s)
+  &:hover
+    background: darken($accent, 8%)
+    border-color: darken($accent, 8%)
+    color: $white
+    text-decoration: none
+
+.button--gold
+  background: $gold
+  border-color: $gold
+  color: $navy
+  &:hover
+    background: lighten($gold, 6%)
+    border-color: lighten($gold, 6%)
+    color: $navy
+
+.button--outline
+  background: transparent
+  border-color: $gold
+  color: $gold
+  &:hover
+    background: $gold
+    color: $navy

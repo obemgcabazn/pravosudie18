@@ -1,0 +1,37 @@
+// КАКИЕ ЮРИДИЧЕСКИЕ УСЛУГИ + БЕСПЛАТНАЯ КОНСУЛЬТАЦИЯ
+.services
+  padding: 24px 0 56px
+  @media (min-width: $md)
+    padding: 48px 0 88px
+
+.services__grid
+  display: grid
+  gap: 36px
+  align-items: start
+  @media (min-width: $lg)
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr)
+    gap: 64px
+
+.services__text
+  max-width: 660px
+
+// Акцентный блок: #12263A, светлый текст #E8E4DA
+.consult
+  background: $navy
+  color: $light-text
+  padding: 32px 28px
+  border-top: 3px solid $gold
+  @media (min-width: $md)
+    padding: 40px 36px
+  h3
+    color: $white
+  p
+    color: $light-text
+  p:last-of-type
+    margin-bottom: 0
+
+.consult__actions
+  display: flex
+  flex-wrap: wrap
+  gap: 12px
+  margin: 1.4em 0

@@ -1,0 +1,40 @@
+// ЦЕННОСТИ КОМПАНИИ
+.values
+  padding: 48px 0
+  border-top: 1px solid rgba($gold, .4)
+  @media (min-width: $md)
+    padding: 80px 0
+
+.values__title
+  text-align: center
+  text-transform: uppercase
+  letter-spacing: .08em
+  &::after
+    margin-left: auto
+    margin-right: auto
+
+.values__grid
+  display: grid
+  gap: 32px
+  margin-top: 32px
+  @media (min-width: $md)
+    grid-template-columns: repeat(3, 1fr)
+    gap: 40px
+
+.value
+  text-align: center
+  img
+    display: block
+    width: 120px
+    height: 120px
+    margin: 0 auto 16px
+    // фон иконок (jpg) совпадает с фоном страницы
+  h3
+    font-size: 20px
+    text-transform: uppercase
+    letter-spacing: .06em
+    margin-bottom: .6em
+  p
+    color: $muted
+    margin: 0 auto
+    max-width: 340px

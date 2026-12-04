@@ -1,70 +1,49 @@
-<div id="inform">
-  <div class="x">
-    <div class="about">
-      <p>Наши юристы осуществляют защиту на территории г. Санкт-Петербург. <br>Для каждой индивидуальной ситуации мы подберем узкопрофильного юриста, который будет уверенно и компетентно отстаивать ваши интересы в суде.</p>
-      <p>Все наши адвокаты действуют исключительно в правовом поле.</p>
+<?php
+defined( 'ABSPATH' ) || exit;
+$c = kanon_contacts();
+?>
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div class="site-footer__about">
+        <p>Наши юристы осуществляют защиту на территории г. Санкт-Петербург.</p>
+        <p>Для каждой индивидуальной ситуации мы подберем профильного юриста, который будет уверенно и компетентно отстаивать ваши интересы.</p>
+        <p>Все наши юристы действуют исключительно в правовом поле.</p>
+      </div>
+
+      <div class="site-footer__contacts">
+        <h3>Контакты:</h3>
+        <ul>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+            <span><?= esc_html( $c['address'] ) ?></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+            <a href="<?= esc_attr( $c['phone_link'] ) ?>" rel="nofollow"><?= esc_html( $c['phone'] ) ?></a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg>
+            <a href="mailto:<?= esc_attr( $c['email'] ) ?>"><?= esc_html( $c['email'] ) ?></a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>
+            <a href="<?= esc_url( $c['max'] ) ?>" rel="nofollow noopener" target="_blank">Max</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.7 19.5c-.2 1-.8 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.8 8.8-7.9c.4-.3-.1-.5-.6-.2L6.6 13.4l-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg>
+            <a href="<?= esc_url( $c['telegram'] ) ?>" rel="nofollow noopener" target="_blank">Telegram</a>
+          </li>
+        </ul>
+      </div>
     </div>
-    <div class="contacts">
-      <h3>Контакты</h3>
-      <i><span></span><a href="tel:+79817780555" rel="nofollow">8 981-77-80-555</a></i>
-      <i><span></span>г. Санкт-Петербург, ул. Восстания 13, офис 2</i>
-      <!-- <i><span></span>pravosudie18@bk.ru</i> -->
-      <i><span></span><a href="whatsapp://send/?phone=79817780555" rel="nofollow">WhatsApp</a></i>
-      <i><span class="fa-telegram"></span><a href="https://t.me/+79817780555" rel="nofollow">Telegram</a></i>
-      <!-- <i><span></span><a href="https://www.instagram.com/buldakov_advokat/">Instagram</a></i> -->
-    </div>
-    <div class="feedback" style="display: none;">
-      <div id="form-messages"></div>
-      <div id="recaptcha" class="g-recaptcha" data-sitekey="6Le9gGUUAAAAAMJiA5pqtU77QRR7B8xJeGu_jwrg" data-callback="onCompleted" data-size="invisible"><div>Could not connect to the reCAPTCHA service. Please check your internet connection and reload to get a reCAPTCHA challenge.</div></div>
-      <form id="ajax-contact" method="post" action="/mailer.php">
-        <textarea id="message" rows="11" name="message" placeholder="Текст" required=""></textarea>
-        <input type="email" id="email" name="email" placeholder="Адрес эл. почты" required="">
-        <button type="submit">Отправить</button>
-      </form>
-    </div>
-  </div>
-</div>
-</div><!-- wrapper -->
-<div id="myBtn" style="display: none;"><span title="Наверх" alt="Наверх"></span></div>
-<div id="r-panel" style="display: none;">
 
-  <div id="rp-phone" class="rp-name">
-    <span style="font-family: FontAwesome" title="Позвонить"></span>
-
-    <div id="phone-content" class="rpi-content">
-      <i></i>
-      <b>Мы готовы помочь</b>
-      <b style="color: #6194E5"><span style="font-weight: normal" class="rpics" title="Звонить по указанному номеру."> </span><a href="tel:+79817780555">+7 981-77-80-555</a></b>
-      <i><span> </span><a href="whatsapp://send/?phone=79817780555"> WhatsApp</a></i>
-      <i><span> </span><a href="https://www.instagram.com/buldakov_advokat/"> Instagram</a></i>
-    </div>
-  </div>
-
-<!--  <div id="rp-message" class="rp-name">-->
-<!--    <span style="font-family: FontAwesome" title="Отправить письмо"></span>-->
-<!--    <div id="message-content" class="rpi-content">-->
-<!--      <b></b>-->
-<!--      <a href="javascript:send_question_on();">Задать вопрос</a>-->
-<!--    </div>-->
-<!--  </div>-->
-
-  <div id="rp-chat" class="rp-name">
-    <span style="font-family: FontAwesome" title="Whats App чат"></span>
-
-    <div id="сhat-content" class="rpi-content">
-      <b></b>
-      <a href="https://api.whatsapp.com/send?phone=79225005888" target="blank">Whats App - Чат</a>
+    <div class="site-footer__bottom">
+      &copy; <?= date( 'Y' ) ?> КАНОН, юридическая компания
     </div>
   </div>
-</div>
-<div id="myModal">
-  <div class="modal-content">
-    <div class="modalPanel"><span class="close">×</span></div>
-    <div class="modal-header"><div id="modalText"></div></div>
-    <div class="modal-body"></div>
-    <div class="modal-footer"></div>
-  </div>
-</div>
+</footer>
+
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
     (function (d, w, c) {

@@ -33,29 +33,12 @@ foreach ($includes as $file){
  * @var $args - Начальные параметры для темы
  */
 $args = array(
+  // Собирается webpack-ом (npm run build) из src/sass и src/index.js
   'styles' => array(
-    array( 'handle' => 'banner', 'src' => 'css/banner.css?2', 'deps' => array() ),
-    array( 'handle' => 'banner-style', 'src' => 'css/banner-styles.css?2', 'deps' => array() ),
-    array( 'handle' => 'chevron', 'src' => 'css/chevron.css?2', 'deps' => array() ),
-    array( 'handle' => 'iconochive', 'src' => 'css/iconochive.css?2', 'deps' => array() ),
-    array( 'handle' => 'main', 'src' => 'css/main.css', 'deps' => array() ),
-    array( 'handle' => 'navigation', 'src' => 'css/navigation.css?2', 'deps' => array() ),
-    array( 'handle' => 'slider', 'src' => 'css/slider.css?2', 'deps' => array() ),
-    array( 'handle' => 'styles', 'src' => 'css/styles.css?2', 'deps' => array() ),
+    array( 'handle' => 'styles', 'src' => 'css/styles.css?' . filemtime( get_template_directory() . '/css/styles.css' ), 'deps' => array() ),
   ),
   'scripts' => array(
-    array( 'handle' => 'jquery', 'src' => 'js/jquery.min.js', 'deps' => array( ) ),
-    array( 'handle' => 'wombat', 'src' => 'js/wombat.js', 'deps' => array( ) ),
-    array( 'handle' => 'api', 'src' => 'js/api.js', 'deps' => array( 'jquery' ) ),
-    array( 'handle' => 'app', 'src' => 'js/app.js', 'deps' => array( ) ),
-    array( 'handle' => 'athena', 'src' => 'js/athena.js', 'deps' => array( ) ),
-    array( 'handle' => 'bundle', 'src' => 'js/bundle-playback.js', 'deps' => array( ) ),
-    array( 'handle' => 'donation', 'src' => 'js/donation-banner.min.js', 'deps' => array( ) ),
-    array( 'handle' => 'navigation', 'src' => 'js/navigation.js', 'deps' => array( ) ),
-    array( 'handle' => 'polyfill', 'src' => 'js/polyfill.min.js', 'deps' => array( ) ),
-    array( 'handle' => 'recaptcha__en', 'src' => 'js/recaptcha__en.js', 'deps' => array( ) ),
-    array( 'handle' => 'ruffle', 'src' => 'js/ruffle.js', 'deps' => array( ) ),
-    array( 'handle' => 'script', 'src' => 'js/scripts.js', 'deps' => array( ) ),
+    array( 'handle' => 'script', 'src' => 'js/scripts.js?' . filemtime( get_template_directory() . '/js/scripts.js' ), 'deps' => array() ),
   ),
   'nav_menus' => array(
     'header_menu' => __( 'Верхнее меню' ),
@@ -70,6 +53,26 @@ $args = array(
   ),
 );
 $theme = new Theme_Class( $args );
+
+/**
+ * Контакты компании (шапка, подвал, кнопки).
+ * TODO: уточнить ссылку на Max (сейчас - ссылка по номеру телефона).
+ */
+function kanon_contacts() {
+  return array(
+    'phone'         => '8 999 515 55 58',
+    'phone_link'    => 'tel:+79995155558',
+    'email'         => 'kanonspb@list.ru',
+    'address'       => 'Санкт-Петербург, ул. Восстания 13',
+    'max'           => 'https://max.ru/u/79995155558',
+    'telegram'      => 'https://t.me/+79995155558',
+  );
+}
+
+/** Подключаем шрифты и иконки-картинки темы */
+function kanon_img( $file ) {
+  return esc_url( get_template_directory_uri() . '/img/' . $file );
+}
 
 /* Подключение скриптов в хуки */
 //add_action( 'init', function(){

@@ -7,7 +7,7 @@ module.exports = (env) => {
         mode: (env.mode) ? 'development' : 'production',
         entry: './src/index.js',
         output: {
-            path: path.resolve(__dirname, 'public/wp-content/themes/template/js'),
+            path: path.resolve(__dirname, 'public/wp-content/themes/kanon/js'),
             filename: 'scripts.js'
         },
         module: {

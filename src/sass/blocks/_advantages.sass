@@ -1,0 +1,35 @@
+// НАШИ ПРЕИМУЩЕСТВА: белые карточки на фоне страницы
+.advantages
+  padding: 24px 0 48px
+  @media (min-width: $md)
+    padding: 48px 0 72px
+
+.cards
+  display: grid
+  gap: 20px
+  @media (min-width: $md)
+    grid-template-columns: repeat(3, 1fr)
+    gap: 28px
+
+.card
+  background: $white
+  padding: 28px 24px
+  border-top: 3px solid $gold
+  box-shadow: 0 6px 24px rgba($navy, .07)
+  h3
+    font-size: 21px
+    margin-bottom: .6em
+    @media (min-width: $xl)
+      font-size: 22px
+  p
+    color: $muted
+    margin-bottom: 0
+
+.card__num
+  display: block
+  font-family: $heading-font
+  font-weight: $bold-weight
+  font-size: 40px
+  line-height: 1
+  color: $gold
+  margin-bottom: 14px

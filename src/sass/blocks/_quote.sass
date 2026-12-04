@@ -1,0 +1,33 @@
+// ЦИТАТА ПЛЕВАКО
+.quote
+  background: $navy
+  color: $light-text
+  padding: 40px 0
+  border-top: 1px solid rgba($gold, .25)
+  @media (min-width: $md)
+    padding: 56px 0
+  blockquote
+    margin: 0 auto
+    max-width: 800px
+    text-align: center
+    p
+      font-style: italic
+      font-size: 19px
+      line-height: 1.6
+      color: $light-text
+      margin-bottom: 1em
+      @media (min-width: $md)
+        font-size: 22px
+    &::before
+      content: '\201C'
+      display: block
+      font-family: $heading-font
+      font-size: 64px
+      line-height: .6
+      color: $gold
+      margin-bottom: 12px
+  cite
+    font-style: normal
+    font-weight: $bold-weight
+    color: $gold
+    letter-spacing: .08em

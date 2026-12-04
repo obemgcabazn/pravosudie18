@@ -5,3 +5,8 @@ package-lock.json
 /node_modules
 
 public/wp-config.php
+
+*.sql
+
+docs
+.osp

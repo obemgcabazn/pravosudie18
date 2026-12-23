@@ -2,20 +2,14 @@
 # This file is distributed under the same license as the Themes - Twenty Twenty-Five package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2024-12-09 08:37:40+0000\n"
+"PO-Revision-Date: 2025-12-03 15:37:17+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
-"X-Generator: GlotPress/4.0.1\n"
+"X-Generator: GlotPress/4.1.0\n"
 "Language: ru\n"
 "Project-Id-Version: Themes - Twenty Twenty-Five\n"
-
-#. Description of the theme
-#: style.css
-#, gp-priority: high
-msgid "Twenty Twenty-Five emphasizes simplicity and adaptability. It offers flexible design options, supported by a variety of patterns for different page types, such as services and landing pages, making it ideal for building personal blogs, professional portfolios, online magazines, or business websites. Its templates cater to various blog styles, from text-focused to image-heavy layouts. Additionally, it supports international typography and diverse color palettes, ensuring accessibility and customization for users worldwide."
-msgstr "Twenty Twenty-Five подчеркивает простоту и адаптивность. Он предлагает гибкие варианты дизайна, поддерживаемые различными шаблонами для разных типов страниц, таких как сервисные и целевые страницы, что делает его идеальным для создания личных блогов, профессиональных портфолио, онлайн-журналов или бизнес-сайтов. Его шаблоны соответствуют различным стилям блогов, от текстово-ориентированных до насыщенных изображениями. Кроме того, он поддерживает международную типографику и разнообразные цветовые палитры, обеспечивая доступность и настройку для пользователей по всему миру."
 
 #. Theme Name of the theme
 #: style.css patterns/footer-columns.php:66 patterns/footer-newsletter.php:42
@@ -23,6 +17,37 @@ msgstr "Twenty Twenty-Five подчеркивает простоту и адап
 #, gp-priority: high
 msgid "Twenty Twenty-Five"
 msgstr "Twenty Twenty-Five"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "Twenty Twenty-Five emphasizes simplicity and adaptability. It offers flexible design options, supported by a variety of patterns for different page types, such as services and landing pages, making it ideal for building personal blogs, professional portfolios, online magazines, or business websites. Its templates cater to various blog styles, from text-focused to image-heavy layouts. Additionally, it supports international typography and diverse color palettes, ensuring accessibility and customization for users worldwide."
+msgstr "Twenty Twenty-Five подчеркивает простоту и адаптивность. Он предлагает гибкие варианты настроек дизайна, поддерживаемые различными паттернами для разных типов страниц, таких как сервисные и целевые страницы, что делает его идеальным для создания личных блогов, профессиональных портфолио, онлайн-журналов или бизнес-сайтов. Его шаблоны соответствуют различным стилям блогов, от текстово-ориентированных до насыщенных изображениями. Кроме того, он поддерживает международную типографику и разнообразные цветовые палитры, обеспечивая доступность и настройку для пользователей по всему миру."
+
+#: patterns/template-archive-vertical-header-blog.php
+msgctxt "Pattern title"
+msgid "Right-aligned archive"
+msgstr "Архив с выравниванием по правому краю"
+
+#: patterns/template-home-vertical-header-blog.php
+msgctxt "Pattern title"
+msgid "Right-aligned home"
+msgstr "Главная страница с выравниванием по правому краю"
+
+#: patterns/template-query-loop-text-blog.php
+msgctxt "Pattern title"
+msgid "Text blog query loop"
+msgstr "Цикл запроса текстового блога"
+
+#: patterns/template-query-loop-vertical-header-blog.php
+msgctxt "Pattern title"
+msgid "Right-aligned query loop"
+msgstr "Цикл запроса с выравниванием по правому краю"
+
+#: patterns/template-search-text-blog.php
+msgctxt "Pattern title"
+msgid "Text blog search results"
+msgstr "Результаты поиска в текстовом блоге"
 
 #: patterns/text-faqs.php:35 patterns/text-faqs.php:51
 #: patterns/text-faqs.php:71 patterns/text-faqs.php:87
@@ -84,7 +109,7 @@ msgctxt "Font size name"
 msgid "Extra Large"
 msgstr "Очень крупный"
 
-#: functions.php:76
+#: functions.php:80
 msgid "Checkmark"
 msgstr "Галочка"
 
@@ -165,7 +190,7 @@ msgctxt "Color name"
 msgid "Base"
 msgstr "Базовый"
 
-#: functions.php:106
+#: functions.php:109
 msgid "A collection of full page layouts."
 msgstr "Коллекция макетов полных страниц."
 
@@ -489,16 +514,6 @@ msgctxt "Testimonial section heading."
 msgid "What people are saying"
 msgstr "Отзывы пользователей"
 
-#: patterns/testimonials-6-col.php
-msgctxt "Pattern description"
-msgid "A section with three columns and two rows, each containing a testimonial and citation."
-msgstr "Раздел с тремя колонками и двумя рядами, каждый из которых содержит отзыв и цитату."
-
-#: patterns/testimonials-6-col.php
-msgctxt "Pattern title"
-msgid "3 column layout with 6 testimonials"
-msgstr "Макет из 3 колонок с 6 отзывами"
-
 #: patterns/testimonials-2-col.php:67 patterns/testimonials-6-col.php:34
 #: patterns/testimonials-6-col.php:51 patterns/testimonials-6-col.php:68
 #: patterns/testimonials-6-col.php:89 patterns/testimonials-6-col.php:104
@@ -507,33 +522,15 @@ msgctxt "Sample testimonial citation."
 msgid "Otto Reid <br><sub>Springfield, IL</sub>"
 msgstr "Отто Рейд <br><sub>Спрингфилд, Иллинойс</sub>"
 
-#: patterns/testimonials-2-col.php:65 patterns/testimonials-6-col.php:30
-#: patterns/testimonials-6-col.php:47 patterns/testimonials-6-col.php:64
-#: patterns/testimonials-6-col.php:85 patterns/testimonials-6-col.php:101
-#: patterns/testimonials-6-col.php:116
-msgctxt "Sample testimonial."
-msgid "“Amazing quality and care. I love all your products.”"
-msgstr "“Потрясающее качество и внимание к деталям. Я люблю все ваши продукты.”"
-
 #: patterns/testimonials-2-col.php:38 patterns/testimonials-large.php:36
 msgctxt "Sample testimonial citation."
 msgid "Jo Mulligan <br /><sub>Atlanta, GA</sub>"
 msgstr "Джо Маллиган <br /><sub>Атланта, Джорджия</sub>"
 
-#: patterns/testimonials-2-col.php:36 patterns/testimonials-large.php:32
-msgctxt "Sample testimonial."
-msgid "“Superb product and customer service!”"
-msgstr "“Превосходный продукт и отличное обслуживание клиентов!”"
-
 #: patterns/testimonials-2-col.php:26 patterns/testimonials-2-col.php:55
 msgctxt "Alt text for testimonial image."
 msgid "Picture of a person"
 msgstr "Изображение человека"
-
-#: patterns/testimonials-2-col.php
-msgctxt "Pattern description"
-msgid "Two columns with testimonials and avatars."
-msgstr "Две колонки с отзывами и аватарами."
 
 #: patterns/testimonials-2-col.php
 msgctxt "Pattern title"
@@ -568,11 +565,6 @@ msgstr "Фотоблог — одиночная запись"
 msgctxt "Prefix before the post date block."
 msgid "Published on"
 msgstr "Опубликовано"
-
-#: patterns/template-single-offset.php
-msgctxt "Pattern title"
-msgid "Offset post without featured image"
-msgstr "Запись без основной картинки"
 
 #: patterns/template-single-news-blog.php
 msgctxt "Pattern title"
@@ -610,16 +602,6 @@ msgstr "Результаты поиска в фотоблоге"
 msgctxt "Pattern title"
 msgid "News blog search results"
 msgstr "Результаты поиска в новостном блоге"
-
-#: patterns/template-query-loop.php
-msgctxt "Pattern description"
-msgid "A list of posts, 1 column, with featured image and post date."
-msgstr "Список записей, 1 колонка, с основной картинкой и датой публикации."
-
-#: patterns/template-query-loop-photo-blog.php
-msgctxt "Pattern description"
-msgid "A list of posts, 3 columns, with only featured images."
-msgstr "Список записей, 3 колонки, только с основными изображениями."
 
 #: patterns/template-query-loop-photo-blog.php
 msgctxt "Pattern title"
@@ -790,11 +772,6 @@ msgstr "Получите доступ к нашим бесплатным ста�
 msgid "Choose your membership"
 msgstr "Выберите членство"
 
-#: patterns/pricing-3-col.php
-msgctxt "Pattern description"
-msgid "A three-column boxed pricing table designed to showcase services, descriptions, and pricing options."
-msgstr "Таблица с тремя колонками для отображения услуг, описаний и вариантов цен."
-
 #: patterns/pricing-2-col.php:82
 msgid "20€/month"
 msgstr "20€/месяц"
@@ -880,11 +857,6 @@ msgid "Next and previous post links."
 msgstr "Ссылки на следующую и предыдущую записи."
 
 #: patterns/page-shop-home.php
-msgctxt "Pattern description"
-msgid "A shop homepage pattern."
-msgstr "Шаблон главной страницы магазина."
-
-#: patterns/page-shop-home.php
 msgctxt "Pattern title"
 msgid "Shop homepage"
 msgstr "Главная страница магазина"
@@ -901,11 +873,6 @@ msgstr "email@example.com"
 #: patterns/page-portfolio-home.php:27
 msgid "My name is Anna Möller and these are some of my photo projects."
 msgstr "Меня зовут Анна Мёллер, и это некоторые из моих фотопроектов."
-
-#: patterns/page-portfolio-home.php
-msgctxt "Pattern description"
-msgid "A portfolio homepage pattern."
-msgstr "Шаблон главной страницы портфолио."
 
 #: patterns/page-portfolio-home.php
 msgctxt "Pattern title"
@@ -1056,11 +1023,6 @@ msgstr "Широкий обложка, который можно примени�
 msgctxt "Pattern title"
 msgid "Coming soon"
 msgstr "Скоро"
-
-#: patterns/page-business-home.php
-msgctxt "Pattern description"
-msgid "A business homepage pattern."
-msgstr "Шаблон главной страницы бизнеса."
 
 #: patterns/page-business-home.php
 msgctxt "Pattern title"
@@ -1340,11 +1302,6 @@ msgid "About the event"
 msgstr "О мероприятии"
 
 #: patterns/heading-and-paragraph-with-image.php
-msgctxt "Pattern description"
-msgid "A two-column section with a heading and paragraph on the left, and an image on the right."
-msgstr "Двухколоночный раздел с заголовком и абзацем слева и изображением справа."
-
-#: patterns/heading-and-paragraph-with-image.php
 msgctxt "Pattern title"
 msgid "Heading and paragraph with image on the right"
 msgstr "Заголовок и абзац с изображением справа"
@@ -1375,16 +1332,6 @@ msgstr "Антуриумы"
 msgid "Close up of a red anthurium."
 msgstr "Крупный план красного антуриума."
 
-#: patterns/grid-with-categories.php
-msgctxt "Pattern description"
-msgid "A grid section with different categories."
-msgstr "Сеточный раздел с различными категориями."
-
-#: patterns/grid-with-categories.php
-msgctxt "Pattern title"
-msgid "Grid with categories"
-msgstr "Сетка с категориями"
-
 #: patterns/grid-videos.php:23
 msgid "Podcast"
 msgstr "Подкаст"
@@ -1412,11 +1359,6 @@ msgid "The Stories Book, a fine collection of moments in time featuring photogra
 msgstr "Книга историй, прекрасная коллекция мгновений времени с фотографиями Луиса Флеккенштейна, Пола Странда и Асахачи Коно, доступна для предзаказа"
 
 #: patterns/format-link.php
-msgctxt "Pattern description"
-msgid "A link post format with a description and an emphasized link for key content."
-msgstr "Формат поста ссылки с описанием и выделенной ссылкой для ключевого контента."
-
-#: patterns/format-link.php
 msgctxt "Pattern title"
 msgid "Link format"
 msgstr "Формат ссылки"
@@ -1430,19 +1372,9 @@ msgid "Episode 1: Acoma Pueblo with Prof. Fiona Presley"
 msgstr "Эпизод 1: Пуэбло Акома с профессором Фионой Пресли"
 
 #: patterns/format-audio.php
-msgctxt "Pattern description"
-msgid "An audio post format with an image, title, audio player, and description."
-msgstr "Аудио формат поста с изображением, заголовком, аудиоплеером и описанием."
-
-#: patterns/format-audio.php
 msgctxt "Pattern title"
 msgid "Audio format"
 msgstr "Аудио формат"
-
-#: patterns/footer.php
-msgctxt "Pattern description"
-msgid "Footer columns with logo, title, tagline and links."
-msgstr "Подвал с колонками, логотипом, названием, слоганом и ссылками."
 
 #: patterns/footer.php
 msgctxt "Pattern title"
@@ -1498,27 +1430,12 @@ msgstr "О нас"
 msgid "Blog"
 msgstr "Блог"
 
-#: patterns/footer-columns.php
-msgctxt "Pattern description"
-msgid "Footer columns with title, tagline and links."
-msgstr "Подвал с колонками, заголовком, слоганом и ссылками."
-
-#: patterns/footer-columns.php
-msgctxt "Pattern title"
-msgid "Footer with columns"
-msgstr "Подвал с колонками"
-
 #. translators: Designed with WordPress. %s: WordPress link.
 #: patterns/footer-centered.php:33 patterns/footer-columns.php:73
 #: patterns/footer-newsletter.php:49 patterns/footer-social.php:35
 #: patterns/footer.php:82
 msgid "Designed with %s"
 msgstr "Создано с помощью %s"
-
-#: patterns/footer-centered.php
-msgctxt "Pattern description"
-msgid "Footer with centered site title and tagline."
-msgstr "Нижний колонтитул с выровненным по центру названием сайта и слоганом."
 
 #: patterns/footer-centered.php
 msgctxt "Pattern title"
@@ -1616,16 +1533,6 @@ msgstr "Это некоторые из предстоящих мероприят
 msgid "Events"
 msgstr "Мероприятия"
 
-#: patterns/event-3-col.php
-msgctxt "Pattern description"
-msgid "A header with title and text and three columns that show 3 events with their images and titles."
-msgstr "Заголовок с названием и текстом, а также тремя колонками, которые показывают 3 мероприятия с их изображениями и названиями."
-
-#: patterns/event-3-col.php
-msgctxt "Pattern title"
-msgid "Events, 3 columns with event images and titles"
-msgstr "Мероприятия, 3 колонки с изображениями и названиями мероприятий"
-
 #: patterns/cta-newsletter.php:32 patterns/footer-newsletter.php:30
 #: patterns/page-coming-soon.php:39
 #: patterns/services-subscriber-only-section.php:51
@@ -1719,16 +1626,6 @@ msgstr "Черно-белый цветок"
 #: patterns/cta-grid-products-link.php:20
 msgid "Our online store."
 msgstr "Наш интернет-магазин."
-
-#: patterns/cta-grid-products-link.php
-msgctxt "Pattern description"
-msgid "A call to action featuring product images."
-msgstr "Призыв к действию с изображениями продуктов."
-
-#: patterns/cta-grid-products-link.php
-msgctxt "Pattern title"
-msgid "Call to action with grid layout with products and link"
-msgstr "Призыв к действию с сеточным макетом с продуктами и ссылкой"
 
 #: patterns/cta-events-list.php:106 patterns/cta-events-list.php:144
 msgid "Thornville, OH, USA"
@@ -2033,6 +1930,12 @@ msgstr "Фотография крупным планом красного цве
 msgid "About Us"
 msgstr "О нас"
 
+#. translators: %s is the brand name, e.g., 'Fleurs'.
+#: patterns/banner-with-description-and-images-grid.php:31
+#: patterns/overlapped-images.php:47
+msgid "%s is a flower delivery and subscription business. Based in the EU, our mission is not only to deliver stunning flower arrangements across but also foster knowledge and enthusiasm on the beautiful gift of nature: flowers."
+msgstr "%s — это бизнес по доставке цветов и подписке. Основанный в ЕС, наша миссия заключается не только в доставке великолепных цветочных композиций, но и в содействии знаниям и энтузиазму по поводу прекрасного подарка природы: цветов."
+
 #: patterns/banner-with-description-and-images-grid.php
 msgctxt "Pattern description"
 msgid "A banner with a short paragraph, and two images displayed in a grid layout."
@@ -2050,12 +1953,6 @@ msgstr "#истории"
 #: patterns/banner-poster.php:51
 msgid "Let’s hear them."
 msgstr "Давайте послушаем их."
-
-#. translators: %s is the brand name, e.g., 'Fleurs'.
-#: patterns/banner-with-description-and-images-grid.php:31
-#: patterns/overlapped-images.php:47
-msgid "%s is a flower delivery and subscription business. Based in the EU, our mission is not only to deliver stunning flower arrangements across but also foster knowledge and enthusiasm on the beautiful gift of nature: flowers."
-msgstr "%s — это бизнес по доставке цветов и подписке. Основанный в ЕС, наша миссия заключается не только в доставке великолепных цветочных композиций, но и в содействии знаниям и энтузиазму по поводу прекрасного подарка природы: цветов."
 
 #: patterns/banner-poster.php:39
 msgid "Fuego Bar, Mexico City"
@@ -2175,7 +2072,7 @@ msgctxt "Pattern title"
 msgid "Banner with book description"
 msgstr "Баннер с описанием книги"
 
-#: functions.php:105
+#: functions.php:108
 msgid "Pages"
 msgstr "Страницы"
 
@@ -2203,19 +2100,62 @@ msgctxt "Template part name"
 msgid "Header with large title"
 msgstr "Заголовок с крупным заголовком"
 
+#: patterns/testimonials-6-col.php
+msgctxt "Pattern description"
+msgid "A section with three columns and two rows, each containing a testimonial and citation."
+msgstr "Раздел с тремя столбцами и двумя рядами, каждый из которых содержит отзыв и цитату."
+
+#: patterns/testimonials-2-col.php:65 patterns/testimonials-6-col.php:30
+#: patterns/testimonials-6-col.php:47 patterns/testimonials-6-col.php:64
+#: patterns/testimonials-6-col.php:85 patterns/testimonials-6-col.php:101
+#: patterns/testimonials-6-col.php:116
+msgctxt "Sample testimonial."
+msgid "“Amazing quality and care. I love all your products.”"
+msgstr "“Потрясающее качество и внимание к деталям. Я люблю все ваши товары.”"
+
+#: patterns/testimonials-6-col.php
+msgctxt "Pattern title"
+msgid "3 column layout with 6 testimonials"
+msgstr "Макет из 3 столбцов с 6 отзывами"
+
 #: patterns/binding-format.php
 msgctxt "Pattern title"
 msgid "Post format name"
 msgstr "Имя формата записи"
 
-#: functions.php:134
+#: functions.php:136
 msgctxt "Label for the block binding placeholder in the editor"
 msgid "Post format name"
 msgstr "Имя формата записи"
 
-#: functions.php:114
+#: patterns/testimonials-2-col.php:36 patterns/testimonials-large.php:32
+msgctxt "Sample testimonial."
+msgid "“Superb product and customer service!”"
+msgstr "“Превосходный товар и отличное обслуживание клиентов!”"
+
+#: patterns/testimonials-2-col.php
+msgctxt "Pattern description"
+msgid "Two columns with testimonials and avatars."
+msgstr "Два столбца с отзывами и аватарами."
+
+#: functions.php:117
 msgid "A collection of post format patterns."
 msgstr "Коллекция паттернов форматов записей"
+
+#: patterns/template-single-offset.php
+msgctxt "Pattern title"
+msgid "Offset post without featured image"
+msgstr "Запись без основного изображения"
+
+#: patterns/template-query-loop.php
+msgctxt "Pattern description"
+msgid "A list of posts, 1 column, with featured image and post date."
+msgstr "Список записей, 1 столбец, с изображением и датой публикации."
+
+#: patterns/template-query-loop-photo-blog.php
+msgctxt "Pattern description"
+msgid "A list of posts, 3 columns, with only featured images."
+msgstr "Список записей, 3 столбца, только с основными изображениями."
 
 #: patterns/template-query-loop-news-blog.php:49
 msgid "Older Posts"
@@ -2231,6 +2171,11 @@ msgctxt "Pattern title"
 msgid "Pricing, 3 columns"
 msgstr "Цены, 3 столбца"
 
+#: patterns/pricing-3-col.php
+msgctxt "Pattern description"
+msgid "A three-column boxed pricing table designed to showcase services, descriptions, and pricing options."
+msgstr "Таблица с тремя столбцами для отображения услуг, описаний и вариантов цен."
+
 #: patterns/cta-centered-heading.php
 msgctxt "Pattern description"
 msgid "A hero with a centered heading, paragraph and button."
@@ -2241,14 +2186,99 @@ msgctxt "Pattern title"
 msgid "Pricing, 2 columns"
 msgstr "Цены, 2 столбца"
 
+#: patterns/page-shop-home.php
+msgctxt "Pattern description"
+msgid "A shop homepage pattern."
+msgstr "Паттерн главной страницы магазина."
+
+#: patterns/page-portfolio-home.php
+msgctxt "Pattern description"
+msgid "A portfolio homepage pattern."
+msgstr "Паттерн главной страницы портфолио."
+
+#: patterns/page-business-home.php
+msgctxt "Pattern description"
+msgid "A business homepage pattern."
+msgstr "Паттерн главной страницы бизнеса."
+
+#: patterns/heading-and-paragraph-with-image.php
+msgctxt "Pattern description"
+msgid "A two-column section with a heading and paragraph on the left, and an image on the right."
+msgstr "Раздел из двух столбцов с заголовком, абзацем слева и изображением справа."
+
+#: patterns/header-columns.php
+msgctxt "Pattern description"
+msgid "Site header with site title and navigation in columns."
+msgstr "Заголовок с названием сайта и навигацией в столбцах."
+
 #: patterns/header-columns.php
 msgctxt "Pattern title"
 msgid "Header with columns"
 msgstr "Заголовок со столбцами"
 
+#: patterns/grid-with-categories.php
+msgctxt "Pattern description"
+msgid "A grid section with different categories."
+msgstr "Сеточный раздел с различными рубриками."
+
+#: patterns/grid-with-categories.php
+msgctxt "Pattern title"
+msgid "Grid with categories"
+msgstr "Сетка с рубриками"
+
+#: patterns/format-link.php
+msgctxt "Pattern description"
+msgid "A link post format with a description and an emphasized link for key content."
+msgstr "Формат записи ссылки с описанием и выделенной ссылкой для ключевого контента."
+
+#: patterns/format-audio.php
+msgctxt "Pattern description"
+msgid "An audio post format with an image, title, audio player, and description."
+msgstr "Аудио формат записи с изображением, заголовком, аудиоплеером и описанием."
+
+#: patterns/footer.php
+msgctxt "Pattern description"
+msgid "Footer columns with logo, title, tagline and links."
+msgstr "Подвал со столбцами, логотипом, названием, слоганом и ссылками."
+
 #: patterns/footer-columns.php:51 patterns/footer.php:59
 msgid "Patterns"
 msgstr "Паттерны"
+
+#: patterns/footer-columns.php
+msgctxt "Pattern description"
+msgid "Footer columns with title, tagline and links."
+msgstr "Подвал со столбцами, заголовком, слоганом и ссылками."
+
+#: patterns/footer-columns.php
+msgctxt "Pattern title"
+msgid "Footer with columns"
+msgstr "Подвал со столбцами"
+
+#: patterns/footer-centered.php
+msgctxt "Pattern description"
+msgid "Footer with centered site title and tagline."
+msgstr "Подвал с выровненным по центру названием сайта и слоганом."
+
+#: patterns/event-3-col.php
+msgctxt "Pattern description"
+msgid "A header with title and text and three columns that show 3 events with their images and titles."
+msgstr "Заголовок с названием и текстом, а также тремя столбцами, которые показывают 3 мероприятия с их изображениями и названиями."
+
+#: patterns/event-3-col.php
+msgctxt "Pattern title"
+msgid "Events, 3 columns with event images and titles"
+msgstr "Мероприятия, 3 столбца с изображениями и названиями мероприятий"
+
+#: patterns/cta-grid-products-link.php
+msgctxt "Pattern description"
+msgid "A call to action featuring product images."
+msgstr "Призыв к действию с изображениями товаров."
+
+#: patterns/cta-grid-products-link.php
+msgctxt "Pattern title"
+msgid "Call to action with grid layout with products and link"
+msgstr "Призыв к действию с сеточным макетом с товарами и ссылкой"
 
 #: theme.json
 msgctxt "Template part name"
@@ -2307,6 +2337,88 @@ msgstr "Цикл записей новостного блога"
 #: patterns/grid-with-categories.php:22
 msgid "Top Categories"
 msgstr "Лучшие рубрики"
+
+#: patterns/template-404-vertical-header-blog.php
+msgctxt "Pattern title"
+msgid "Right-aligned 404"
+msgstr "Выровненный по правому краю 404"
+
+#: patterns/hero-podcast.php:49
+msgctxt "Button text"
+msgid "YouTube"
+msgstr "YouTube"
+
+#: functions.php:116
+msgid "Post formats"
+msgstr "Форматы записей"
+
+#: patterns/template-archive-text-blog.php
+msgctxt "Pattern title"
+msgid "Text blog archive"
+msgstr "Архив текстового блога"
+
+#: patterns/template-home-text-blog.php
+msgctxt "Pattern title"
+msgid "Text blog home"
+msgstr "Главная страница текстового блога"
+
+#: patterns/template-page-vertical-header-blog.php
+msgctxt "Pattern title"
+msgid "Right-aligned page"
+msgstr "Страница с выравниванием по правому краю"
+
+#: patterns/template-single-text-blog.php
+msgctxt "Pattern title"
+msgid "Text blog single post"
+msgstr "Одиночная запись текстового блога"
+
+#: patterns/event-schedule.php:132 patterns/media-instagram-grid.php:52
+msgid "The Acropolis of Athens."
+msgstr "Акрополь в Афинах."
+
+#: patterns/event-schedule.php:163
+msgid "Black and white photo of an African woman."
+msgstr "Черно-белая фотография африканской женщины."
+
+#: patterns/text-faqs.php
+msgctxt "Pattern description"
+msgid "A FAQs section with a FAQ heading and list of questions and answers."
+msgstr "Раздел часто задаваемых вопросов с заголовком и списком вопросов и ответов."
+
+#: patterns/vertical-header.php
+msgctxt "Pattern title"
+msgid "Vertical site header"
+msgstr "Вертикальный заголовок сайта"
+
+#: patterns/vertical-header.php
+msgctxt "Pattern description"
+msgid "Vertical site header with site title and navigation."
+msgstr "Вертикальный заголовок с названием сайта и навигацией"
+
+#: patterns/header-centered.php
+msgctxt "Pattern title"
+msgid "Centered site header"
+msgstr "Заголовок с центрированием"
+
+#: patterns/header-centered.php
+msgctxt "Pattern description"
+msgid "Site header with centered site title and navigation."
+msgstr "Заголовок с выровненным по центру названием сайта и навигацией."
+
+#: patterns/header-large-title.php
+msgctxt "Pattern description"
+msgid "Site header with large site title and right-aligned navigation."
+msgstr "Заголовок с крупным названием сайта и навигацией, выровненной вправо."
+
+#: patterns/header.php
+msgctxt "Pattern description"
+msgid "Site header with site title and navigation."
+msgstr "Заголовок с названием сайта и навигацией."
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Vertical site header"
+msgstr "Вертикальный заголовок сайта"
 
 #. Author of the theme
 #: style.css

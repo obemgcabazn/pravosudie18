@@ -13,6 +13,8 @@
   "devDependencies": {
     "css-loader": "^6.10.0",
     "group-css-media-queries-loader": "^4.3.0",
+    "gulp": "^5.0.1",
+    "gulp-livereload": "^4.0.2",
     "mini-css-extract-plugin": "^2.8.1",
     "sass": "^1.108.2",
     "sass-loader": "^14.1.1",

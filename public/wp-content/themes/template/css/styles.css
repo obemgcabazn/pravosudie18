@@ -2546,42 +2546,26 @@ table.table-striped tbody tr:nth-child(odd) td, table.table-striped tbody tr:nth
 .site-brand {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
+  gap: 14px;
   color: #C8A777 !important;
 }
 .site-brand:hover {
   color: rgb(83.038702392%, 72.8619238271%, 58.0593368237%) !important;
 }
 .site-brand__mark {
-  width: 52px;
-  height: 52px;
-  border-radius: 50%;
-  overflow: hidden;
   flex: none;
 }
 .site-brand__mark img {
   display: block;
-  width: 300%;
-  max-width: none;
-  margin: -70% 0 0 -100%;
-}
-.site-brand__text {
-  display: flex;
-  flex-direction: column;
-  line-height: 1;
+  height: 48px;
+  width: auto;
 }
 .site-brand__name {
   font-family: "PT Serif", serif;
   font-weight: 700;
-  font-size: 26px;
-  letter-spacing: 0.18em;
-}
-.site-brand__sub {
-  font-size: 11px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: #E8E4DA;
-  margin-top: 5px;
+  font-size: 28px;
+  line-height: 1;
+  letter-spacing: 0.2em;
 }
 
 .site-contacts {
@@ -2665,6 +2649,46 @@ table.table-striped tbody tr:nth-child(odd) td, table.table-striped tbody tr:nth
   color: #C8A777;
 }
 
+.site-nav .has-sub {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.site-nav .sub-toggle {
+  width: 40px;
+  height: 40px;
+  position: relative;
+}
+.site-nav .sub-toggle::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 7px;
+  height: 7px;
+  margin: -6px 0 0 -4px;
+  border-right: 2px solid #C8A777;
+  border-bottom: 2px solid #C8A777;
+  transform: rotate(45deg);
+}
+.site-nav .sub-menu {
+  display: none;
+  flex-basis: 100%;
+  padding: 0 0 8px 16px;
+}
+.site-nav .sub-menu a {
+  padding: 10px 18px;
+  text-transform: none;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+.site-nav .sub-menu a:hover {
+  color: #C8A777;
+}
+.site-nav .has-sub.is-open > .sub-menu {
+  display: block;
+}
+
 .site-nav__contacts {
   padding: 8px 0 16px;
   display: flex;
@@ -2734,32 +2758,74 @@ table.table-striped tbody tr:nth-child(odd) td, table.table-striped tbody tr:nth
   color: rgba(232, 228, 218, 0.7);
 }
 
+.practice {
+  background: #F7F5F0;
+  border-top: 1px solid rgba(200, 167, 119, 0.4);
+  border-bottom: 1px solid rgba(200, 167, 119, 0.4);
+}
+
+.practice__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.practice__list li {
+  margin: 0;
+}
+.practice__list li::before {
+  display: none;
+}
+.practice__list a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 4px;
+  text-align: center;
+  color: #12263A;
+  font-weight: 400;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.practice__list a:hover {
+  color: #9A7B43;
+  text-decoration: none;
+}
+.practice__list img {
+  display: block;
+  width: 48px;
+  height: 48px;
+}
+
 .quote {
-  background: #12263A;
+  background: #00243A;
   color: #E8E4DA;
-  padding: 40px 0;
+  padding: 32px 0 40px;
   border-top: 1px solid rgba(200, 167, 119, 0.25);
 }
+
+.quote__logo {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  margin: 0 auto 24px;
+}
+
 .quote blockquote {
-  margin: 0 auto;
-  max-width: 800px;
-  text-align: center;
+  margin: 0 0 0 auto;
+  max-width: 560px;
+  text-align: right;
 }
 .quote blockquote p {
   font-style: italic;
-  font-size: 19px;
+  font-size: 17px;
   line-height: 1.6;
   color: #E8E4DA;
-  margin-bottom: 1em;
-}
-.quote blockquote::before {
-  content: "“";
-  display: block;
-  font-family: "PT Serif", serif;
-  font-size: 64px;
-  line-height: 0.6;
-  color: #C8A777;
-  margin-bottom: 12px;
+  margin-bottom: 0.8em;
 }
 .quote cite {
   font-style: normal;
@@ -2770,16 +2836,6 @@ table.table-striped tbody tr:nth-child(odd) td, table.table-striped tbody tr:nth
 
 .hero {
   padding: 48px 0 24px;
-}
-
-.hero__grid {
-  display: grid;
-  gap: 40px;
-  align-items: center;
-}
-
-.hero__text {
-  max-width: 660px;
 }
 
 .hero__lead {
@@ -2794,16 +2850,6 @@ table.table-striped tbody tr:nth-child(odd) td, table.table-striped tbody tr:nth
 
 .hero__list {
   margin-bottom: 1.2em;
-}
-
-.hero__logo img {
-  display: block;
-  width: 100%;
-  max-width: 420px;
-  height: auto;
-  margin: 0 auto;
-  border-radius: 4px;
-  box-shadow: 0 18px 50px rgba(18, 38, 58, 0.25);
 }
 
 .advantages {
@@ -3837,15 +3883,54 @@ html {
   .site-nav a {
     padding: 14px 18px;
   }
+  .site-nav .has-sub {
+    flex-wrap: nowrap;
+  }
+  .site-nav .sub-toggle {
+    width: 20px;
+    margin-left: -14px;
+  }
+  .site-nav .sub-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 260px;
+    padding: 8px 0;
+    background: #12263A;
+    border: 1px solid rgba(200, 167, 119, 0.35);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+    z-index: 30;
+  }
+  .site-nav .has-sub.is-open > .sub-menu {
+    display: block;
+  }
+  .site-nav .has-sub:hover > .sub-menu,
+  .site-nav .has-sub:focus-within > .sub-menu {
+    display: block;
+  }
+  .site-nav .sub-menu {
+    flex-direction: column;
+  }
   .site-footer__grid {
     grid-template-columns: 1.4fr 1fr;
     gap: 64px;
   }
+  .practice__list a {
+    flex-direction: row;
+    justify-content: center;
+    gap: 16px;
+    padding: 14px 16px;
+    font-size: 16px;
+  }
+  .practice__list img {
+    width: 64px;
+    height: 64px;
+  }
   .quote {
-    padding: 56px 0;
+    padding: 48px 0 56px;
   }
   .quote blockquote p {
-    font-size: 22px;
+    font-size: 19px;
   }
   .hero {
     padding: 80px 0 48px;
@@ -4334,10 +4419,6 @@ html {
   }
   .site-nav__contacts {
     display: none;
-  }
-  .hero__grid {
-    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-    gap: 64px;
   }
   .services__grid {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);

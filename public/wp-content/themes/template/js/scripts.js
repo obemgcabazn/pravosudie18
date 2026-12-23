@@ -37,7 +37,7 @@ eval("{__webpack_require__.r(__webpack_exports__);\n// extracted by mini-css-ext
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var jquery__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! jquery */ \"./node_modules/jquery/dist/jquery.js\");\n/* harmony import */ var _js_menu__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./js/menu */ \"./src/js/menu.js\");\n/* harmony import */ var _sass_styles_sass__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./sass/styles.sass */ \"./src/sass/styles.sass\");\n\n\n\n\n\n(0,_js_menu__WEBPACK_IMPORTED_MODULE_1__[\"default\"])();\n\n\n//# sourceURL=webpack://_blank-tmp.loc/./src/index.js?\n}");
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var jquery__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! jquery */ \"./node_modules/jquery/dist/jquery.js\");\n/* harmony import */ var _js_menu__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./js/menu */ \"./src/js/menu.js\");\n/* harmony import */ var _sass_styles_sass__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./sass/styles.sass */ \"./src/sass/styles.sass\");\n\r\n\r\n\r\n\r\n\r\n(0,_js_menu__WEBPACK_IMPORTED_MODULE_1__[\"default\"])();\r\n(0,_js_menu__WEBPACK_IMPORTED_MODULE_1__.initSubmenus)();\r\n\n\n//# sourceURL=webpack://_blank-tmp.loc/./src/index.js?\n}");
 
 /***/ },
 
@@ -48,7 +48,7 @@ eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var jqu
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   \"default\": () => (/* binding */ initMenu)\n/* harmony export */ });\n// Мобильное меню\nfunction initMenu() {\n  const toggle = document.querySelector('.nav-toggle');\n  const nav = document.querySelector('.site-nav');\n  if (!toggle || !nav) return;\n\n  toggle.addEventListener('click', () => {\n    const open = nav.classList.toggle('is-open');\n    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');\n  });\n}\n\n\n//# sourceURL=webpack://_blank-tmp.loc/./src/js/menu.js?\n}");
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   \"default\": () => (/* binding */ initMenu),\n/* harmony export */   initSubmenus: () => (/* binding */ initSubmenus)\n/* harmony export */ });\n// Мобильное меню\nfunction initMenu() {\n  const toggle = document.querySelector('.nav-toggle');\n  const nav = document.querySelector('.site-nav');\n  if (!toggle || !nav) return;\n\n  toggle.addEventListener('click', () => {\n    const open = nav.classList.toggle('is-open');\n    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');\n  });\n}\n\r\n// Выпадающие списки в мобильном меню\r\nfunction initSubmenus() {\r\n  document.querySelectorAll('.sub-toggle').forEach((btn) => {\r\n    btn.addEventListener('click', () => {\r\n      const li = btn.closest('.has-sub');\r\n      const open = li.classList.toggle('is-open');\r\n      btn.setAttribute('aria-expanded', open ? 'true' : 'false');\r\n    });\r\n  });\r\n}\r\n\n\n//# sourceURL=webpack://_blank-tmp.loc/./src/js/menu.js?\n}");
 
 /***/ }
 

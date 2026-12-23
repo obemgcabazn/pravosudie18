@@ -1,31 +1,54 @@
-// ЦИТАТА ПЛЕВАКО
+// ЛОГОТИП (ФЕМИДА) + ЦИТАТА ПЛЕВАКО
 .quote
-  background: $navy
+  background: #00243A   // фон логотипа logo.png
   color: $light-text
-  padding: 40px 0
+  padding: 32px 0 40px
   border-top: 1px solid rgba($gold, .25)
   @media (min-width: $md)
-    padding: 56px 0
+    padding: 48px 0 56px
+
+.quote__logo
+  display: block
+  width: 100%
+  max-width: 350px
+  height: auto
+  margin: 0 auto 24px
+
+// Десктоп: логотип по центру, цитата справа от него — под телефоном/почтой из шапки
+.quote .container
+  @media (min-width: $lg)
+    display: grid
+    grid-template-columns: 1fr minmax(0, 420px) 1fr
+    column-gap: 32px
+    align-items: start
+    .quote__logo
+      grid-column: 2
+      grid-row: 1
+      margin-bottom: 0
+    blockquote
+      grid-column: 3
+      grid-row: 1
+      align-self: start
+      margin: 0 0 0 auto
+      max-width: 330px
+
+.quote
   blockquote
-    margin: 0 auto
-    max-width: 800px
-    text-align: center
+    margin: 0 0 0 auto
+    max-width: 330px
+    text-align: right
     p
       font-style: italic
-      font-size: 19px
+      font-size: 17px
       line-height: 1.6
       color: $light-text
-      margin-bottom: 1em
+      margin-bottom: .8em
       @media (min-width: $md)
-        font-size: 22px
-    &::before
-      content: '\201C'
-      display: block
-      font-family: $heading-font
-      font-size: 64px
-      line-height: .6
-      color: $gold
-      margin-bottom: 12px
+        font-size: 19px
+      @media (min-width: $lg)
+        font-size: 15px
+      @media (min-width: $xl)
+        font-size: 17px
   cite
     font-style: normal
     font-weight: $bold-weight

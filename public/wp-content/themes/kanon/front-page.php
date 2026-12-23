@@ -12,6 +12,7 @@ get_header(); ?>
 
   <section class="quote">
     <div class="container">
+      <img class="quote__logo" src="<?= kanon_img( 'femida.webp' ) ?>" alt="КАНОН - юридическая компания" width="350" height="350">
       <blockquote>
         <p>Верю я, что сегодняшний день в летописях русского правосудия не будет днем, за который покраснеет общество, разбитое в своей надежде на господство правды в русском суде. Верю я, они уйдут отсюда с приобретенным убеждением, что правда есть и действует!</p>
         <cite>Ф.Н.&nbsp;Плевако</cite>
@@ -21,25 +22,21 @@ get_header(); ?>
 
   <section class="hero">
     <div class="container">
-      <div class="hero__grid">
-        <div class="hero__text">
-          <h1>Юридические услуги в Санкт-Петербурге</h1>
-          <p class="hero__lead">Наша компания предоставляет юридическую помощь на территории Санкт-Петербурга и Ленинградской области. Находимся на ул. Восстания, в 5 минутах от станции метро Площадь Восстания. Вы можете обратиться к нам при возникновении правовых вопросов любой сложности.</p>
-          <p class="hero__list-title">Специализируемся на следующих делах:</p>
-          <ul class="hero__list list-diamond">
-            <li>Взыскание долгов</li>
-            <li>Банкротство юридических и физических лиц</li>
-            <li>Оформление исковых требований</li>
-            <li>Составление договоров</li>
-            <li>Оспаривание сделок</li>
-            <li>Привлечение к субсидиарной ответственности</li>
-            <li>Наследственные и семейные споры</li>
-          </ul>
-          <p>Мы реально оцениваем перспективы по делу, осуществляем защиту на всех стадиях судебных разбирательств и досудебного производства.</p>
-        </div>
-        <div class="hero__logo">
-          <img src="<?= kanon_img( 'logo.jpg' ) ?>" alt="КАНОН - юридическая компания" width="420" height="420">
-        </div>
+      <div class="hero__text">
+        <h1>Юридические услуги в Санкт-Петербурге</h1>
+        <p class="hero__lead">Наша компания предоставляет юридическую помощь на территории Санкт-Петербурга и Ленинградской области. Вы можете обратиться к нам при возникновении правовых вопросов любой сложности. Мы находимся на ул. Восстания, в 5 минутах от станции метро Площадь Восстания.</p>
+        <p class="hero__list-title">Специализируемся на следующих делах:</p>
+        <ul class="hero__list list-diamond">
+          <li>Взыскание долгов</li>
+          <li>Банкротство юридических и физических лиц</li>
+          <li>Оформление исковых требований</li>
+          <li>Составление договоров</li>
+          <li>Оспаривание сделок</li>
+          <li>Привлечение к субсидиарной ответственности</li>
+            <li>Защита от субсидиарной ответственности</li>
+          <li>Наследственные и семейные споры</li>
+        </ul>
+        <p>Мы реально оцениваем перспективы по делу, осуществляем защиту на всех стадиях судебных разбирательств и досудебного производства.</p>
       </div>
     </div>
   </section>
@@ -89,22 +86,32 @@ get_header(); ?>
     </div>
   </section>
 
+  <nav class="practice" aria-label="Направления">
+    <div class="container">
+      <ul class="practice__list">
+        <li><a href="/urist/arbitrazhnoe_pravo"><img src="<?= kanon_img( 'icon-scales-of-justice.jpg' ) ?>" alt="" width="128" height="128"><span>Арбитражные дела</span></a></li>
+        <li><a href="/advokat/grazhdanskoe_pravo"><img src="<?= kanon_img( 'icon-building.jpg' ) ?>" alt="" width="128" height="128"><span>Гражданские дела</span></a></li>
+        <li><a href="/advokat/ugolovnoe_pravo"><img src="<?= kanon_img( 'icon-handcuffs.jpg' ) ?>" alt="" width="128" height="128"><span>Уголовные дела</span></a></li>
+      </ul>
+    </div>
+  </nav>
+
   <section class="values">
     <div class="container">
       <h2 class="section-title values__title">Ценности нашей компании</h2>
       <div class="values__grid">
         <div class="value">
-          <img src="<?= kanon_img( 'icon-handcuffs.jpg' ) ?>" alt="" width="120" height="120" loading="lazy">
+          <img src="<?= kanon_img( 'privacy.png' ) ?>" alt="" width="120" height="120" loading="lazy">
           <h3>Конфиденциальность</h3>
           <p>Мы безоговорочно следуем правилам адвокатской этики и гарантируем полную конфиденциальность полученных от клиентов данных.</p>
         </div>
         <div class="value">
-          <img src="<?= kanon_img( 'icon-scales-of-justice.jpg' ) ?>" alt="" width="120" height="120" loading="lazy">
+          <img src="<?= kanon_img( 'reliability.png' ) ?>" alt="" width="120" height="120" loading="lazy">
           <h3>Надежность</h3>
           <p>Наша команда – профессионалы своего дела с многолетней успешной практикой. Мы можем помочь с решением даже самых сложных юридических вопросов.</p>
         </div>
         <div class="value">
-          <img src="<?= kanon_img( 'icon-building.jpg' ) ?>" alt="" width="120" height="120" loading="lazy">
+          <img src="<?= kanon_img( 'productivity.png' ) ?>" alt="" width="120" height="120" loading="lazy">
           <h3>Продуктивность</h3>
           <p>Наши юристы работают эффективно и оперативно, экономя ваши время, силы и средства.</p>
         </div>

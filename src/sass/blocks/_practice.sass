@@ -1,0 +1,44 @@
+// ПАНЕЛЬ ПЕРЕЛИНКОВКИ: арбитражные / гражданские / уголовные дела
+.practice
+  background: $bg
+  border-top: 1px solid rgba($gold, .4)
+  border-bottom: 1px solid rgba($gold, .4)
+
+.practice__list
+  list-style: none
+  margin: 0
+  padding: 0
+  display: grid
+  grid-template-columns: repeat(3, 1fr)
+  li
+    margin: 0
+    &::before
+      display: none
+  a
+    display: flex
+    flex-direction: column
+    align-items: center
+    gap: 4px
+    padding: 12px 4px
+    text-align: center
+    color: $navy
+    font-weight: $medium-weight
+    font-size: 12px
+    letter-spacing: .06em
+    text-transform: uppercase
+    @media (min-width: $md)
+      flex-direction: row
+      justify-content: center
+      gap: 16px
+      padding: 14px 16px
+      font-size: 16px
+    &:hover
+      color: $accent
+      text-decoration: none
+  img
+    display: block
+    width: 96px
+    height: 96px
+    @media (min-width: $md)
+      width: 128px
+      height: 128px

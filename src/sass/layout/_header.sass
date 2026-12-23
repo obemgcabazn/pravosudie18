@@ -20,36 +20,22 @@
 .site-brand
   display: inline-flex
   align-items: center
-  gap: 12px
+  gap: 14px
   color: $gold !important
   &:hover
     color: lighten($gold, 8%) !important
   &__mark
-    width: 52px
-    height: 52px
-    border-radius: 50%
-    overflow: hidden
     flex: none
     img
       display: block
-      width: 300%
-      max-width: none
-      margin: -70% 0 0 -100%
-  &__text
-    display: flex
-    flex-direction: column
-    line-height: 1
+      height: 48px
+      width: auto
   &__name
     font-family: $heading-font
     font-weight: $bold-weight
-    font-size: 26px
-    letter-spacing: .18em
-  &__sub
-    font-size: 11px
-    letter-spacing: .14em
-    text-transform: uppercase
-    color: $light-text
-    margin-top: 5px
+    font-size: 28px
+    line-height: 1
+    letter-spacing: .2em
 
 .site-contacts
   display: none
@@ -131,6 +117,64 @@
   .current-menu-item > a,
   a[aria-current="page"]
     color: $gold
+
+// Выпадающие списки
+.site-nav
+  .has-sub
+    display: flex
+    flex-wrap: wrap
+    align-items: center
+    @media (min-width: $md)
+      flex-wrap: nowrap
+  .sub-toggle
+    width: 40px
+    height: 40px
+    position: relative
+    @media (min-width: $md)
+      width: 20px
+      margin-left: -14px
+    &::after
+      content: ''
+      position: absolute
+      top: 50%
+      left: 50%
+      width: 7px
+      height: 7px
+      margin: -6px 0 0 -4px
+      border-right: 2px solid $gold
+      border-bottom: 2px solid $gold
+      transform: rotate(45deg)
+  .sub-menu
+    display: none
+    flex-basis: 100%
+    padding: 0 0 8px 16px
+    @media (min-width: $md)
+      position: absolute
+      top: 100%
+      left: 0
+      min-width: 260px
+      padding: 8px 0
+      background: $navy
+      border: 1px solid rgba($gold, .35)
+      box-shadow: 0 12px 30px rgba(0, 0, 0, .3)
+      z-index: 30
+    a
+      padding: 10px 18px
+      text-transform: none
+      letter-spacing: .02em
+      white-space: nowrap
+      &:hover
+        color: $gold
+  .has-sub.is-open > .sub-menu
+    display: block
+    @media (min-width: $md)
+      display: block
+  @media (min-width: $md)
+    .has-sub:hover > .sub-menu,
+    .has-sub:focus-within > .sub-menu
+      display: block
+    .sub-menu
+      flex-direction: column
 
 // Контакты в мобильном меню
 .site-nav__contacts

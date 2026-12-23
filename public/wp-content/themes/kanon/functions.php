@@ -79,6 +79,21 @@ function kanon_img( $file ) {
 //  wp_register_script( 'slick', get_template_directory_uri() . '/js/assets/slick.min.js', array('jquery'), '', true );
 //} );
 
+/** Верхнее меню: класс и кнопка раскрытия для пунктов с подменю (их ждут стили и js/menu.js) */
+add_filter( 'nav_menu_css_class', function( $classes, $item, $args ) {
+  if ( 'header_menu' === $args->theme_location && in_array( 'menu-item-has-children', $classes, true ) ) {
+    $classes[] = 'has-sub';
+  }
+  return $classes;
+}, 10, 3 );
+
+add_filter( 'walker_nav_menu_start_el', function( $output, $item, $depth, $args ) {
+  if ( 'header_menu' === $args->theme_location && in_array( 'menu-item-has-children', (array) $item->classes, true ) && 0 === $depth ) {
+    $output .= '<button type="button" class="sub-toggle" aria-expanded="false" aria-label="Открыть подменю"></button>';
+  }
+  return $output;
+}, 10, 4 );
+
 // Удаляет слово Архив из заголовка Рубрики
 add_filter( 'get_the_archive_title', function( $title ){
   return preg_replace('~^[^:]+: ~', '', $title );

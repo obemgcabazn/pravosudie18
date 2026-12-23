@@ -25,11 +25,8 @@ $c = kanon_contacts();
   <div class="container">
     <div class="site-header__top">
       <a href="<?= esc_url( home_url( '/' ) ) ?>" class="site-brand" aria-label="КАНОН - юридическая компания">
-        <span class="site-brand__mark"><img src="<?= kanon_img( 'logo.jpg' ) ?>" alt=""></span>
-        <span class="site-brand__text">
-          <span class="site-brand__name">КАНОН</span>
-          <span class="site-brand__sub">юридическая компания</span>
-        </span>
+        <span class="site-brand__mark"><img src="<?= kanon_img( 'logo-header.png' ) ?>" alt=""></span>
+<!--        <span class="site-brand__name">KANON</span>-->
       </a>
 
       <div class="site-contacts">
@@ -51,11 +48,15 @@ $c = kanon_contacts();
 
   <nav class="site-nav" id="site-nav" aria-label="Основное меню">
     <div class="container">
-      <ul class="site-nav__list">
-        <li><a href="/urist">Юристы</a></li>
-        <li><a href="/advokat/">Адвокаты</a></li>
-        <li><a href="/contacts/">Контакты</a></li>
-      </ul>
+      <?php
+      wp_nav_menu( array(
+        'theme_location' => 'header_menu',
+        'container'      => false,
+        'menu_class'     => 'site-nav__list',
+        'depth'          => 2,
+        'fallback_cb'    => false,
+      ) );
+      ?>
       <div class="site-nav__contacts">
         <a href="<?= esc_attr( $c['phone_link'] ) ?>" rel="nofollow"><?= esc_html( $c['phone'] ) ?></a>
         <a href="mailto:<?= esc_attr( $c['email'] ) ?>"><?= esc_html( $c['email'] ) ?></a>

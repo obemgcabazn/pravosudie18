@@ -9,3 +9,14 @@ export default function initMenu() {
     toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
   });
 }
+
+// Выпадающие списки в мобильном меню
+export function initSubmenus() {
+  document.querySelectorAll('.sub-toggle').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const li = btn.closest('.has-sub');
+      const open = li.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+}

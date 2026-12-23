@@ -6,7 +6,7 @@
 
     <main id="content" role="main">
        <div class="container">
-           <div id="content">
+           <div class="page-content">
               <?php the_content(); ?>
            </div>
        </div>
